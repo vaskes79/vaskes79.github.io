@@ -983,12 +983,6 @@ svg {
 .tech-strip-track {
   display: flex;
   width: max-content;
-  animation: marquee 34s linear infinite;
-  will-change: transform;
-}
-
-.tech-strip:hover .tech-strip-track {
-  animation-play-state: paused;
 }
 
 .tech-strip-track span {
@@ -1008,12 +1002,6 @@ svg {
   font-size: 13px;
   font-weight: 400;
   opacity: 0.64;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
 }
 
 /* About */
