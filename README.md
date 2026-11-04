@@ -5,10 +5,10 @@
 ## Локальный запуск
 
 ```bash
-python3 -m http.server 8000
+npx serve .
 ```
 
-Откройте [http://localhost:8000](http://localhost:8000). Локальный сервер нужен для загрузки переводов из `locales.json`.
+Откройте [http://localhost:3000](http://localhost:3000). Локальный сервер нужен для загрузки переводов из `locales.json`.
 
 ## Структура
 
