@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vasily Guzov — Fullstack Developer (TypeScript, React, Node.js, PHP)</title>
+  <meta name="description" content="Fullstack developer in Saint Petersburg with 10 years of commercial experience. Accessible web applications with TypeScript, React, Next.js, Node.js, and PHP — from architecture to launch.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#282a36" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vasily Guzov — Fullstack Developer (TypeScript, React, Node.js, PHP)">
+  <meta property="og:description" content="Accessible interfaces and reliable systems — full cycle, from architecture to launch.">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23bd93f9'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='30' fill='%23282a36'%3Evg%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Vasily Guzov — home" data-i18n-aria-label="a11y.brandHome">
+        <span class="brand-mark" aria-hidden="true">vg</span>
+        <span class="brand-name">guzov<span>.</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Main navigation" data-i18n-aria-label="a11y.mainNav">
+        <a class="nav-link" href="#about" data-i18n="nav.about">About</a>
+        <a class="nav-link" href="#experience" data-i18n="nav.experience">Experience</a>
+        <a class="nav-link" href="#stack" data-i18n="nav.stack">Stack</a>
+        <a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a>
+        <a class="nav-link" href="#process" data-i18n="nav.process">Process</a>
+        <a class="nav-link nav-link--mobile" href="#contact" data-i18n="nav.contact">Contact</a>
+        <div class="nav-meta">
+          <p class="nav-meta-status">
+            <span class="nav-meta-status-dot" aria-hidden="true"></span>
+            <span data-i18n="header.availableNew">Open to new opportunities</span>
+          </p>
+          <a class="nav-meta-email" href="mailto:hello@example.com">hello@example.com</a>
+          <div class="nav-meta-links">
+            <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <span class="availability">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <span data-i18n="header.availability">Open to work</span>
+        </span>
+        <a class="button button--accent button--small header-cta" href="#contact">
+          <span data-i18n="action.discuss">Get in touch</span>
+          <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/>
+          </svg>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="a11y.language">
+          <button class="lang-switch-button" type="button" data-lang="en" aria-pressed="true" lang="en" disabled>EN</button>
+          <button class="lang-switch-button" type="button" data-lang="ru" aria-pressed="false" lang="ru" disabled>RU</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-menu-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow reveal">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="hero.role">Fullstack developer</span>
+            <span class="eyebrow-slash" aria-hidden="true">/</span>
+            <span>2026</span>
+          </p>
+
+          <h1 class="hero-title reveal" id="hero-title" data-i18n-html="hero.title">
+            From interface<br>
+            to server —<br>
+            <em>seamless.</em>
+          </h1>
+
+          <p class="hero-lead reveal" data-i18n="hero.lead">
+            I’m Vasily Guzov, a fullstack developer with 10 years of commercial
+            experience. I build accessible web applications with TypeScript, React,
+            Next.js, Node.js, and PHP — from architecture to the last interface detail.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="button button--accent" href="#contact">
+              <span data-i18n="action.discuss">Get in touch</span>
+              <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/>
+              </svg>
+            </a>
+            <a class="button button--ghost" href="#stack">
+              <span data-i18n="hero.viewStack">Explore my stack</span>
+              <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 3v10M4 9l4 4 4-4"/>
+              </svg>
+            </a>
+          </div>
+
+          <ul class="hero-facts reveal" aria-label="Quick facts" data-i18n-aria-label="a11y.facts">
+            <li><span class="hero-fact-num" aria-hidden="true">01</span> <span data-i18n="hero.fact1">Saint Petersburg</span></li>
+            <li><span class="hero-fact-num" aria-hidden="true">02</span> <span data-i18n="hero.fact2">Since 2016</span></li>
+            <li><span class="hero-fact-num" aria-hidden="true">03</span> <span data-i18n="hero.fact3">Accessibility-first</span></li>
+            <li><span class="hero-fact-num" aria-hidden="true">04</span> <span data-i18n="hero.fact4">English B2</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <figure class="code-card">
+            <div class="code-card-bar">
+              <div class="code-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">developer.ts</span>
+              <span class="code-status"><span aria-hidden="true"></span>online</span>
+            </div>
+
+            <div class="code-card-body" tabindex="0" aria-label="TypeScript code snippet" data-i18n-aria-label="a11y.codeSnippet">
+              <pre class="code" lang="en"><code><span class="code-line"><span class="tok-keyword">type</span> <span class="tok-type">Stack</span> <span class="tok-punc">=</span>
+  <span class="tok-punc">|</span> <span class="tok-string">'TypeScript'</span>
+  <span class="tok-punc">|</span> <span class="tok-string">'React'</span>
+  <span class="tok-punc">|</span> <span class="tok-string">'Next.js'</span>
+  <span class="tok-punc">|</span> <span class="tok-string">'Node.js'</span>
+  <span class="tok-punc">|</span> <span class="tok-string">'PHP'</span><span class="tok-punc">;</span>
+
+<span class="tok-keyword">const</span> <span class="tok-prop">developer</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">name</span><span class="tok-punc">:</span> <span class="tok-string">'Vasily Guzov'</span><span class="tok-punc">,</span>
+  <span class="tok-prop">role</span><span class="tok-punc">:</span> <span class="tok-string">'fullstack'</span><span class="tok-punc">,</span>
+  <span class="tok-prop">focus</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-string">'a11y'</span><span class="tok-punc">,</span> <span class="tok-string">'perf'</span><span class="tok-punc">,</span> <span class="tok-string">'DX'</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-prop">since</span><span class="tok-punc">:</span> <span class="tok-bool">2016</span><span class="tok-punc">,</span>
+  <span class="tok-prop">available</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+<span class="tok-punc">}</span> <span class="tok-keyword">satisfies</span> <span class="tok-type">Developer</span><span class="tok-punc">;</span>
+
+<span class="tok-keyword">export default</span> <span class="tok-prop">developer</span><span class="tok-punc">;</span></code></pre>
+            </div>
+
+            <figcaption class="code-card-footer">
+              <span class="code-check"><span aria-hidden="true">✓</span> tsc — no errors</span>
+              <span>UTF-8</span>
+            </figcaption>
+          </figure>
+
+          <div class="code-note" aria-hidden="true">
+            <span class="code-note-star">✳</span>
+            <span data-i18n-html="hero.note">Clean.<br>Typed.<br>Ready to ship.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-strip" aria-hidden="true">
+        <div class="tech-strip-track">
+          <span>TypeScript</span><b>✳</b>
+          <span>React</span><b>✳</b>
+          <span>Next.js</span><b>✳</b>
+          <span>Node.js</span><b>✳</b>
+          <span>PHP</span><b>✳</b>
+          <span>A11Y</span><b>✳</b>
+          <span>TypeScript</span><b>✳</b>
+          <span>React</span><b>✳</b>
+          <span>Next.js</span><b>✳</b>
+          <span>Node.js</span><b>✳</b>
+          <span>PHP</span><b>✳</b>
+          <span>A11Y</span><b>✳</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="about.kicker">(01) · About</p>
+            <h2 class="section-title" id="about-title" data-i18n-html="about.title">
+              One developer.<br>
+              Full <em>cycle.</em>
+            </h2>
+          </div>
+          <p class="section-intro" data-i18n="about.intro">
+            Ten years of commercial experience across frontend, backend, and
+            accessibility — with no handoffs or lost context.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="about-lead" data-i18n="about.lead">
+              I’m a fullstack developer who likes to see the whole picture —
+              from the first sketch to a working product.
+            </p>
+            <p data-i18n="about.body1">
+              Since 2016 I’ve built interfaces with React and Next.js, content
+              platforms with Astro, WordPress, Drupal, and Strapi, and server logic
+              with Node.js/Nest.js and PHP. At Noveo I lead projects end to end:
+              architecture, API contracts, CI/CD, and production releases.
+            </p>
+            <p data-i18n="about.body2">
+              Accessibility is part of the process, not a final checklist. I design
+              to WCAG, test with NVDA, VoiceOver, and JAWS, and run automated audits
+              with Lighthouse and axe-core. I also mentor developers, set code
+              standards, run usability tests, and use LLM tools to speed up routine
+              work.
+            </p>
+          </div>
+
+          <div class="principles reveal">
+            <article class="principle">
+              <span class="principle-num" aria-hidden="true">01</span>
+              <div>
+                <h3 data-i18n="about.principle1.title">Accessibility by default</h3>
+                <p data-i18n="about.principle1.text">WCAG, semantic HTML, screen-reader testing, and automated audits built into the workflow.</p>
+              </div>
+            </article>
+            <article class="principle">
+              <span class="principle-num" aria-hidden="true">02</span>
+              <div>
+                <h3 data-i18n="about.principle2.title">Legacy modernization</h3>
+                <p data-i18n="about.principle2.text">Rebuilding legacy systems and reducing technical debt without stopping the product.</p>
+              </div>
+            </article>
+            <article class="principle">
+              <span class="principle-num" aria-hidden="true">03</span>
+              <div>
+                <h3 data-i18n="about.principle3.title">Mentoring &amp; standards</h3>
+                <p data-i18n="about.principle3.text">Leading developers, introducing code standards, and explaining technical trade-offs without jargon.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="experience.kicker">(02) · Experience</p>
+            <h2 class="section-title" id="experience-title" data-i18n-html="experience.title">
+              Ten years<br>
+              in <em>production.</em>
+            </h2>
+          </div>
+          <p class="section-intro" data-i18n="experience.intro">
+            From junior JavaScript to leading fullstack projects — commercial
+            development since 2016.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="experience.job1.period">2021 — Present</span>
+            </div>
+            <div class="timeline-body">
+              <h3 data-i18n="experience.job1.company">Noveo</h3>
+              <p class="timeline-role" data-i18n="experience.job1.role">Lead Fullstack Developer (React / Node.js)</p>
+              <ul class="timeline-points">
+                <li data-i18n="experience.job1.bullet1">End-to-end development of high-performance Next.js applications, leading projects independently and within a team.</li>
+                <li data-i18n="experience.job1.bullet2">Technical ownership: modernizing legacy builds and designing scalable, accessibility-first architectures.</li>
+                <li data-i18n="experience.job1.bullet3">Secure authentication with NextAuth.js and SSO; dynamic interfaces with Framer Motion and prefers-reduced-motion support.</li>
+                <li data-i18n="experience.job1.bullet4">WCAG compliance, semantic markup, ARIA, screen-reader testing (NVDA, VoiceOver, JAWS), and automated Lighthouse/axe-core audits in CI/CD.</li>
+                <li data-i18n="experience.job1.bullet5">Mentoring developers, raising accessibility standards, building accessible animation patterns, and automating internal tasks with the Hermes harness.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="experience.job2.period">2019 — 2020</span>
+            </div>
+            <div class="timeline-body">
+              <h3 data-i18n="experience.job2.company">Hypercasual Games Studio</h3>
+              <p class="timeline-role" data-i18n="experience.job2.role">Middle+ Frontend React Developer</p>
+              <ul class="timeline-points">
+                <li data-i18n="experience.job2.bullet1">Built UI components from the design system in React and TypeScript.</li>
+                <li data-i18n="experience.job2.bullet2">Integrated with the backend through MST and Apollo Client.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="experience.job3.period">2017 — 2018</span>
+            </div>
+            <div class="timeline-body">
+              <h3 data-i18n="experience.job3.company">Multiplayer Chat</h3>
+              <p class="timeline-role" data-i18n="experience.job3.role">Middle Frontend Developer</p>
+              <ul class="timeline-points">
+                <li data-i18n="experience.job3.bullet1">Built a UI component library with react-styleguidist and styled-components.</li>
+                <li data-i18n="experience.job3.bullet2">Published an npm package consumed by other projects as a dependency.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="experience.job4.period">2016 — 2017</span>
+            </div>
+            <div class="timeline-body">
+              <h3 data-i18n="experience.job4.company">Web Studio</h3>
+              <p class="timeline-role" data-i18n="experience.job4.role">Junior JavaScript Developer</p>
+              <ul class="timeline-points">
+                <li data-i18n="experience.job4.bullet1">HTML/CSS implementation from the design system.</li>
+                <li data-i18n="experience.job4.bullet2">Native JavaScript components; started working with React.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-item--education reveal">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="experience.education.period">1998 — 2002</span>
+              <span class="timeline-label" data-i18n="experience.education.label">Education</span>
+            </div>
+            <div class="timeline-body">
+              <h3 data-i18n="experience.education.title">Mathematics &amp; Informatics</h3>
+              <p class="timeline-role" data-i18n="experience.education.role">State University — bachelor’s degree</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section stack-section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="stack.kicker">(03) · Stack</p>
+            <h2 class="section-title" id="stack-title" data-i18n-html="stack.title">
+              Tools I<br>
+              know <em>well.</em>
+            </h2>
+          </div>
+          <p class="section-intro" data-i18n="stack.intro">
+            I don’t collect technologies — I choose what fits the job. Every tool
+            here comes with production experience.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="tech-card tech-card--featured reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">01</span>
+              <span class="tech-mark" aria-hidden="true"><span>T</span><span>S</span></span>
+            </div>
+            <div class="tech-card-content">
+              <h3>TypeScript</h3>
+              <p data-i18n="stack.ts.desc">Typed contracts shared between client and server. Strict mode, generics, and a codebase that stays readable as it grows.</p>
+            </div>
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Core TypeScript skills" data-i18n-aria-label="a11y.skillsTs">
+                <li>JavaScript</li>
+                <li>strict mode</li>
+                <li>generics</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="tech-card reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">02</span>
+              <span class="tech-mark" aria-hidden="true"><span>R</span><span>e</span></span>
+            </div>
+            <div class="tech-card-content">
+              <h3>React &amp; Next.js</h3>
+              <p data-i18n="stack.react.desc">SPA and SSR applications, design systems, and accessible component patterns — with Redux, MobX, or MST for state.</p>
+            </div>
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Core React and Next.js skills" data-i18n-aria-label="a11y.skillsReact">
+                <li>SSR</li>
+                <li>Redux</li>
+                <li>a11y</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="tech-card reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">03</span>
+              <span class="tech-mark tech-mark--mono" aria-hidden="true">N<span class="tech-mark-dot">_</span></span>
+            </div>
+            <div class="tech-card-content">
+              <h3>Node.js / Nest.js</h3>
+              <p data-i18n="stack.node.desc">REST and GraphQL APIs, JWT authentication, and data layers on PostgreSQL, MongoDB, or MySQL. Tested with Jest and Supertest.</p>
+            </div>
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Core Node.js skills" data-i18n-aria-label="a11y.skillsNode">
+                <li>Nest.js</li>
+                <li>REST</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="tech-card reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">04</span>
+              <span class="tech-mark tech-mark--mono" aria-hidden="true">PHP</span>
+            </div>
+            <div class="tech-card-content">
+              <h3>PHP &amp; WordPress</h3>
+              <p data-i18n="stack.php.desc">Custom WordPress themes and plugins, headless CMS setups with Drupal, Strapi, and WordPress, plus WPML localization.</p>
+            </div>
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Core PHP and WordPress skills" data-i18n-aria-label="a11y.skillsPhp">
+                <li>WordPress</li>
+                <li>Headless CMS</li>
+                <li>WPML</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="tech-card reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">05</span>
+              <span class="tech-mark tech-mark--mono" aria-hidden="true">a11y</span>
+            </div>
+            <div class="tech-card-content">
+              <h3>Accessibility</h3>
+              <p data-i18n="stack.a11y.desc">WCAG 2.1 AA, semantic HTML, ARIA, testing with NVDA, VoiceOver, and JAWS, and automated audits with axe-core and Lighthouse.</p>
+            </div>
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Core accessibility skills" data-i18n-aria-label="a11y.skillsA11y">
+                <li>WCAG</li>
+                <li>axe-core</li>
+                <li>Screen readers</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="stack-note reveal">
+          <span class="stack-note-marker" aria-hidden="true">+</span>
+          <span data-i18n="stack.note">Also in my toolkit: Astro, Gatsby, Stencil, Redux Toolkit, Storybook, Framer Motion, Drupal, Strapi, Docker, GitLab CI, Travis, AWS S3, Cloudflare, Firebase, Jest/RTL, and Figma.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="projects.kicker">(04) · Selected work</p>
+            <h2 class="section-title" id="projects-title" data-i18n-html="projects.title">
+              Built and<br>
+              <em>shipped.</em>
+            </h2>
+          </div>
+          <p class="section-intro" data-i18n="projects.intro">
+            Enterprise accessibility, a 2D game, a local-first notes app, and two
+            content platforms — projects I can walk through in detail.
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">01</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.one.title">Enterprise accessibility platform</h3>
+              <p class="project-role" data-i18n="projects.one.role">Lead frontend developer</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.one.desc">A corporate IT site built accessibility-first: WCAG, screen-reader testing with real users, atomic CI/CD deploys, and API contracts agreed with backend teams. Server-side logic on Next.js keeps the frontend fast.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>Next.js</li>
+                <li>Drupal</li>
+                <li>WCAG</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">02</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.two.title">2D Canvas game</h3>
+              <p class="project-role" data-i18n="projects.two.role">Frontend, backend, lead</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.two.desc">An interactive 2D canvas game with online chat and player rankings. Nest.js backend with JWT authentication; 85%+ test coverage of game logic, API services, and auth middleware.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>React</li>
+                <li>Nest.js</li>
+                <li>Canvas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">03</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.three.title">Video Notes</h3>
+              <p class="project-role" data-i18n="projects.three.role">Developer</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.three.desc">A platform for video notes with timecodes and export to HTML, Markdown, or plain text. All data stays local in IndexedDB with client-side CRUD.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>React</li>
+                <li>IndexedDB</li>
+                <li>Netlify</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">04</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.four.title">Actor agency blog → JAMstack</h3>
+              <p class="project-role" data-i18n="projects.four.role">Fullstack developer — full migration</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.four.desc">Moved a WordPress blog to JAMstack: Astro frontend, headless WordPress, an English version, and WPML with AI translation (DeepL/OpenAI) plus human review. Content updates trigger automatic rebuilds and deploys.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>Astro</li>
+                <li>WordPress</li>
+                <li>WPML</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">05</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.five.title">Actor agency website</h3>
+              <p class="project-role" data-i18n="projects.five.role">Frontend, backend, CI/CD</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.five.desc">Actor profile admin with secure data entry, MongoDB storage, Cloudflare media delivery, AWS S3 deploys, and automatic rebuilds on new applications. WCAG 2.1 AA, NVDA/VoiceOver testing, and a11y checks in CI.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>Gatsby</li>
+                <li>Strapi</li>
+                <li>WCAG</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="process.kicker">(05) · Process</p>
+            <h2 class="section-title" id="process-title" data-i18n-html="process.title">
+              Clear at<br>
+              every <em>step.</em>
+            </h2>
+          </div>
+          <p class="section-intro" data-i18n="process.intro">
+            A clear plan, intermediate results, and a final launch — with
+            accessibility and quality checks built in from the start.
+          </p>
+        </div>
+
+        <ol class="process-list">
+          <li class="process-step reveal">
+            <span class="process-num" aria-hidden="true">01</span>
+            <h3 data-i18n="process.step1.title">Discovery</h3>
+            <p data-i18n="process.step1.text">We discuss the goal, users, constraints, and accessibility requirements. We define scope and what done looks like.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num" aria-hidden="true">02</span>
+            <h3 data-i18n="process.step2.title">Architecture</h3>
+            <p data-i18n="process.step2.text">I choose the stack and map out data structures, API contracts, and the key interface flows.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num" aria-hidden="true">03</span>
+            <h3 data-i18n="process.step3.title">Development</h3>
+            <p data-i18n="process.step3.text">I work in iterations, share progress, write tests, and run accessibility audits alongside feature work.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num" aria-hidden="true">04</span>
+            <h3 data-i18n="process.step4.title">Launch</h3>
+            <p data-i18n="process.step4.text">I optimize performance, help with deployment and CI/CD, and stay available after release.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-top">
+            <p class="contact-kicker" data-i18n="contact.kicker">(06) · Contact</p>
+            <span class="contact-status">
+              <span class="contact-status-dot" aria-hidden="true"></span>
+              <span data-i18n="contact.status">Open to new opportunities</span>
+            </span>
+          </div>
+
+          <div class="contact-main">
+            <h2 class="contact-title" id="contact-title" data-i18n-html="contact.title">
+              Let’s build<br>
+              <em>something useful.</em>
+            </h2>
+            <div class="contact-details">
+              <p data-i18n="contact.text">
+                I’m open to fullstack roles and selected projects. Tell me about
+                the product, the team, and the stack — I’ll reply with a suggested
+                next step.
+              </p>
+              <a class="contact-email" href="mailto:hello@example.com">
+                hello@example.com
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 19 19 5M8 5h11v11"/>
+                </svg>
+              </a>
+              <button class="copy-button" type="button" data-copy="hello@example.com" aria-label="Copy email address" data-i18n-aria-label="a11y.copyEmail">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <rect x="6.5" y="6.5" width="9" height="9" rx="1.5"/>
+                  <path d="M13.5 6.5v-2a1.5 1.5 0 0 0-1.5-1.5H5.5A1.5 1.5 0 0 0 4 4.5V11a1.5 1.5 0 0 0 1.5 1.5h1"/>
+                </svg>
+                <span data-copy-label data-i18n="contact.copy">Copy</span>
+              </button>
+              <span class="sr-only" role="status" aria-live="polite" data-copy-status></span>
+            </div>
+          </div>
+
+          <div class="contact-footer">
+            <p data-i18n="contact.messenger">Or message me:</p>
+            <div class="social-links">
+              <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <span class="contact-star" aria-hidden="true">✳</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand brand--footer" href="#top" aria-label="Vasily Guzov — back to top" data-i18n-aria-label="a11y.brandTop">
+        <span class="brand-mark" aria-hidden="true">vg</span>
+        <span class="brand-name">guzov<span>.</span></span>
+      </a>
+      <p class="footer-copy">© <span data-year>2026</span> <span data-i18n="footer.name">Vasily Guzov</span>. <span data-i18n="footer.tagline">Built with attention to detail.</span></p>
+      <a class="back-to-top" href="#top">
+        <span data-i18n="footer.top">Top</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M8 13V3M4 7l4-4 4 4"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
