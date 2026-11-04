@@ -350,7 +350,7 @@ svg {
   margin-bottom: 24px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -516,15 +516,15 @@ svg {
 .lang-switch-button {
   display: grid;
   place-items: center;
-  min-width: 28px;
-  min-height: 24px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 5px;
   border: 0;
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.04em;
   line-height: 1;
@@ -562,7 +562,7 @@ svg {
   gap: 8px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.045em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -684,7 +684,7 @@ svg {
   margin-bottom: 27px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -751,7 +751,7 @@ svg {
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   list-style: none;
   text-transform: uppercase;
@@ -852,7 +852,7 @@ svg {
 .code-filename {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .code-status {
@@ -862,7 +862,7 @@ svg {
   margin-left: auto;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   text-transform: uppercase;
 }
 
@@ -925,7 +925,7 @@ svg {
   background: var(--code-footer-bg);
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.045em;
   text-transform: uppercase;
 }
@@ -939,7 +939,7 @@ svg {
 
 .code-check span {
   color: var(--code-ok);
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .code-note {
@@ -956,7 +956,7 @@ svg {
   color: var(--note-ink);
   box-shadow: var(--note-shadow);
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 11px;
   font-weight: 500;
   line-height: 1.6;
   letter-spacing: 0.02em;
@@ -1057,7 +1057,7 @@ svg {
   padding-top: 4px;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
 }
 
@@ -1108,7 +1108,7 @@ svg {
 .timeline-period,
 .timeline-label {
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   line-height: 1.6;
   text-transform: uppercase;
@@ -1254,7 +1254,7 @@ svg {
   padding-top: 4px;
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
 }
 
@@ -1365,7 +1365,7 @@ svg {
   border-radius: 999px;
   color: var(--tag-text);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -1414,7 +1414,7 @@ svg {
   margin-top: 28px;
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.8;
 }
 
@@ -1444,7 +1444,7 @@ svg {
   padding-top: 6px;
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   transition: color 0.3s var(--ease);
 }
@@ -1464,7 +1464,7 @@ svg {
   margin-top: 10px;
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.05em;
   line-height: 1.6;
   text-transform: uppercase;
@@ -1492,7 +1492,7 @@ svg {
   border-radius: 999px;
   color: var(--tag-text);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -1525,7 +1525,7 @@ svg {
   display: inline-block;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
 }
 
@@ -1574,7 +1574,7 @@ svg {
 
 .contact-kicker {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1588,7 +1588,7 @@ svg {
   border: 1px solid rgb(var(--accent-ink-rgb) / 0.22);
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -1670,7 +1670,7 @@ svg {
   background: transparent;
   color: rgb(var(--accent-ink-rgb) / 0.84);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   cursor: pointer;
@@ -1701,7 +1701,7 @@ svg {
   padding-top: 22px;
   border-top: 1px solid rgb(var(--accent-ink-rgb) / 0.2);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -1767,7 +1767,7 @@ svg {
 .footer-copy {
   color: var(--faint);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.02em;
 }
 
@@ -1777,7 +1777,7 @@ svg {
   gap: 7px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   transition: color 0.2s var(--ease);
@@ -1974,7 +1974,7 @@ svg {
     gap: 8px;
     color: var(--faint);
     font-family: var(--font-mono);
-    font-size: 8.5px;
+    font-size: 11px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
@@ -1997,7 +1997,7 @@ svg {
     gap: 20px;
     color: var(--muted);
     font-family: var(--font-mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
@@ -2280,18 +2280,11 @@ svg {
   }
 
   .contact-status {
-    font-size: 7.5px;
+    font-size: 11px;
   }
 
   .lang-switch {
     padding: 2px;
-  }
-
-  .lang-switch-button {
-    min-width: 26px;
-    min-height: 26px;
-    padding-inline: 4px;
-    font-size: 7.5px;
   }
 
   .contact-main {
@@ -2353,7 +2346,7 @@ svg {
   .eyebrow {
     gap: 9px;
     margin-bottom: 23px;
-    font-size: 9px;
+    font-size: 11px;
   }
 
   .eyebrow-line {
@@ -2380,7 +2373,7 @@ svg {
   .hero-facts {
     gap: 12px 18px;
     margin-top: 34px;
-    font-size: 8.5px;
+    font-size: 11px;
   }
 
   .code-note {
@@ -2399,12 +2392,12 @@ svg {
 
   .code-card-footer {
     padding-inline: 14px;
-    font-size: 7.5px;
+    font-size: 11px;
   }
 
   .tech-strip-track span {
     padding-block: 13px;
-    font-size: 9.5px;
+    font-size: 11px;
   }
 
   .section {
@@ -2413,7 +2406,7 @@ svg {
 
   .section-kicker {
     margin-bottom: 18px;
-    font-size: 9px;
+    font-size: 11px;
   }
 
   .section-title {
@@ -2438,12 +2431,12 @@ svg {
   }
 
   .contact-kicker {
-    font-size: 8.5px;
+    font-size: 11px;
   }
 
   .contact-status {
     padding: 6px 8px;
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .contact-title {
