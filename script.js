@@ -173,6 +173,7 @@
     menuToggle.addEventListener('click', () => {
       const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
       setMenuState(!isOpen);
+      if (!isOpen) nav.querySelector('a')?.focus();
     });
 
     nav.addEventListener('click', (event) => {
@@ -185,6 +186,12 @@
       if (event.key === 'Escape' && nav.classList.contains('is-open')) {
         setMenuState(false);
         menuToggle.focus();
+      }
+    });
+
+    document.addEventListener('focusin', (event) => {
+      if (nav.classList.contains('is-open') && !nav.contains(event.target) && event.target !== menuToggle) {
+        setMenuState(false);
       }
     });
 
