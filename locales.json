@@ -7,6 +7,7 @@
     "meta.ogLocale": "en_US",
 
     "a11y.skip": "Skip to content",
+    "a11y.portrait": "Portrait of Vasily Guzov",
     "a11y.brandHome": "Vasily Guzov — home",
     "a11y.brandTop": "Vasily Guzov — back to top",
     "a11y.mainNav": "Main navigation",
@@ -151,6 +152,7 @@
     "meta.ogLocale": "ru_RU",
 
     "a11y.skip": "Перейти к содержимому",
+    "a11y.portrait": "Портрет Василия Гузова",
     "a11y.brandHome": "Василий Гузов — на главную",
     "a11y.brandTop": "Василий Гузов — наверх",
     "a11y.mainNav": "Основная навигация",

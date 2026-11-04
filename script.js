@@ -31,6 +31,12 @@
     original: element.getAttribute('aria-label') ?? '',
   }));
 
+  const altBindings = [...document.querySelectorAll('[data-i18n-alt]')].map((element) => ({
+    element,
+    key: element.dataset.i18nAlt,
+    original: element.getAttribute('alt') ?? '',
+  }));
+
   const metadata = {
     title: document.title,
     description: document.querySelector('meta[name="description"]'),
@@ -96,6 +102,10 @@
 
     ariaBindings.forEach(({ element, key, original }) => {
       element.setAttribute('aria-label', translate(key, original));
+    });
+
+    altBindings.forEach(({ element, key, original }) => {
+      element.setAttribute('alt', translate(key, original));
     });
 
     document.title = translate('meta.title', metadata.title);
