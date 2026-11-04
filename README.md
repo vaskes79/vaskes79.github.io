@@ -17,5 +17,6 @@ npx serve .
 - `script.js` — переключение языка и интерактивные элементы.
 - `locales.json` — переводы и метаданные.
 - `images/` — фотография для страницы.
+- `fonts/` — локальные шрифты Manrope, JetBrains Mono и Playfair Display; их лицензии находятся в `fonts/licenses/`.
 
 При обновлении ветки `main` GitHub Actions публикует файлы на GitHub Pages. Node.js и сборка для этого не требуются.
