@@ -173,7 +173,11 @@
     menuToggle.addEventListener('click', () => {
       const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
       setMenuState(!isOpen);
-      if (!isOpen) nav.querySelector('a')?.focus();
+      if (!isOpen) {
+        window.setTimeout(() => {
+          if (nav.classList.contains('is-open')) nav.querySelector('a')?.focus();
+        }, 0);
+      }
     });
 
     nav.addEventListener('click', (event) => {
