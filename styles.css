@@ -1799,8 +1799,6 @@ svg {
 
 /* Reveal on scroll */
 .js .reveal {
-  opacity: 0;
-  transform: translateY(22px);
   transition:
     opacity 0.8s var(--ease),
     transform 0.8s var(--ease);
@@ -1907,7 +1905,7 @@ svg {
     gap: 18px;
   }
 
-  .nav {
+  .js .nav {
     position: absolute;
     top: 100%;
     right: 0;
@@ -1933,7 +1931,7 @@ svg {
       visibility 0.3s;
   }
 
-  .nav.is-open {
+  .js .nav.is-open {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -2019,7 +2017,7 @@ svg {
     margin-left: auto;
   }
 
-  .menu-toggle {
+  .js .menu-toggle {
     display: block;
   }
 
@@ -2115,6 +2113,40 @@ svg {
 
   .contact-title {
     font-size: clamp(3.4rem, 9vw, 5.6rem);
+  }
+}
+
+@media (max-width: 960px) {
+  html:not(.js) .site-header {
+    position: static;
+  }
+
+  html:not(.js) .header-inner {
+    height: auto;
+    flex-wrap: wrap;
+    padding-block: 16px;
+  }
+
+  html:not(.js) .nav {
+    order: 3;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0;
+  }
+
+  html:not(.js) .nav-link {
+    padding: 8px 0;
+    border: 0;
+    font-size: 1rem;
+  }
+
+  html:not(.js) .nav-meta {
+    display: none;
+  }
+
+  html:not(.js) .hero {
+    padding-top: 0;
   }
 }
 
