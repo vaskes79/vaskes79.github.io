@@ -1,22 +1,23 @@
-# Vasily Guzov — Portfolio
+# Привет, я Василий Гузов (Vasily Guzov) 👋
 
-Статический сайт-портфолио на HTML, CSS и JavaScript. Поддерживает английский и русский языки, адаптивную вёрстку и светлую и тёмную темы.
+**Full-stack разработчик** · TypeScript, React, Node.js, PHP · Web Accessibility
 
-## Локальный запуск
+Разрабатываю веб-приложения по всему стеку — от frontend-интерфейсов до backend-сервисов. В коммерческой разработке с 2016 года. Особое внимание уделяю доступным интерфейсам и поддерживаемому коду.
 
-```bash
-npx serve .
-```
+## Основные технологии
 
-Откройте [http://localhost:3000](http://localhost:3000). Локальный сервер нужен для загрузки переводов из `locales.json`.
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Gatsby, Redux, MobX
+- **Backend:** Node.js, NestJS, PHP, WordPress, headless CMS
+- **API и данные:** REST, GraphQL, PostgreSQL, MongoDB, MySQL
+- **Accessibility и тестирование:** WCAG, semantic HTML, ARIA, NVDA, VoiceOver, JAWS, Lighthouse, axe-core, Jest, Supertest
+- **Delivery:** Docker, GitLab CI/CD, Travis CI, AWS S3, Cloudflare
 
-## Структура
+## Избранный проект
 
-- `index.html` — разметка и английский текст по умолчанию.
-- `styles.css` — оформление, темы и адаптивная вёрстка.
-- `script.js` — переключение языка и интерактивные элементы.
-- `locales.json` — переводы и метаданные.
-- `images/` — фотография для страницы.
-- `fonts/` — локальные шрифты Manrope, JetBrains Mono и Playfair Display; их лицензии находятся в `fonts/licenses/`.
+- **[Video Notes](https://github.com/vaskes79/vdn)** — SPA на React и TypeScript для создания заметок к видео с таймкодами: хранение в IndexedDB, экспорт в Markdown, HTML или plain text.
 
-При обновлении ветки `main` GitHub Actions публикует файлы на GitHub Pages. Node.js и сборка для этого не требуются.
+## Где меня найти
+
+- [LinkedIn](https://www.linkedin.com/in/vasily-guzov-6a7813167/)
+- [GitHub](https://github.com/vaskes79)
+- [GitVerse](https://gitverse.ru/guzov)
