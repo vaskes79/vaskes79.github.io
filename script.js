@@ -10,7 +10,8 @@
   const navLinks = [...document.querySelectorAll('.nav-link')];
   const sections = [...document.querySelectorAll('main section[id]')];
   const languageButtons = [...document.querySelectorAll('[data-lang]')];
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const prefersReducedMotion = motionPreference.matches;
   const desktopMedia = window.matchMedia('(min-width: 961px)');
 
   const textBindings = [...document.querySelectorAll('[data-i18n]')].map((element) => ({
@@ -53,6 +54,57 @@
 
   let locales = null;
   let currentLocale = getInitialLocale();
+
+  const initializeTechStrip = () => {
+    const strip = document.querySelector('[data-tech-strip]');
+    const group = strip?.querySelector('[data-tech-strip-group]');
+    const copy = strip?.querySelector('[data-tech-strip-copy]');
+    const toggle = strip?.querySelector('[data-tech-strip-toggle]');
+    if (!group?.children.length || !copy || !toggle) return;
+
+    const items = [...group.children];
+    let repetitions = 1;
+
+    const layout = () => {
+      if (motionPreference.matches) {
+        strip.classList.remove('is-animated');
+        group.replaceChildren(...items);
+        copy.replaceChildren();
+        repetitions = 1;
+        return;
+      }
+
+      strip.classList.add('is-animated');
+      const cycleWidth = group.getBoundingClientRect().width / repetitions;
+      if (cycleWidth <= 0) return;
+
+      // Each half contains only complete cycles, with the same gaps at every seam.
+      const count = Math.max(1, Math.ceil(strip.clientWidth / cycleWidth));
+      if (count !== repetitions || !copy.children.length) {
+        const repetitionsOfItems = (times) => Array.from({ length: times }, () =>
+          items.map((item) => item.cloneNode(true)),
+        ).flat();
+        group.replaceChildren(...items, ...repetitionsOfItems(count - 1));
+        copy.replaceChildren(...repetitionsOfItems(count));
+        repetitions = count;
+      }
+
+      strip.style.setProperty('--tech-strip-duration', `${group.getBoundingClientRect().width / 28}s`);
+    };
+
+    toggle.addEventListener('click', () => {
+      const paused = strip.classList.toggle('is-paused');
+      toggle.setAttribute('aria-pressed', String(paused));
+    });
+
+    layout();
+    motionPreference.addEventListener('change', layout);
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(layout).observe(strip);
+    } else {
+      window.addEventListener('resize', layout, { passive: true });
+    }
+  };
 
   function getInitialLocale() {
     try {
@@ -360,5 +412,6 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   document.documentElement.classList.add('js');
+  initializeTechStrip();
   initializeLocalization();
 })();

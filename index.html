@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vasily Guzov — Fullstack Developer (TypeScript, React, Node.js, PHP)</title>
-  <meta name="description" content="Fullstack developer in Saint Petersburg with 10 years of commercial experience. Accessible web applications with TypeScript, React, Next.js, Node.js, and PHP — from architecture to launch.">
+  <title>Vasily Guzov — AI Integration for Websites and Internal Tools</title>
+  <meta name="description" content="I integrate AI into websites and internal tools. See how a casting director updates actor profiles from a chat without re-entering data in an admin panel.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f5f2f8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#282a36" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Vasily Guzov — Fullstack Developer (TypeScript, React, Node.js, PHP)">
-  <meta property="og:description" content="Accessible interfaces and reliable systems — full cycle, from architecture to launch.">
+  <meta property="og:title" content="Vasily Guzov — AI Integration for Websites and Internal Tools">
+  <meta property="og:description" content="AI integration in practice: a casting director sends materials in a chat, and the website updates the actor’s profile.">
   <meta property="og:locale" content="en_US">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23bd93f9'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='30' fill='%23282a36'%3Evg%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,7 +22,7 @@
   <header class="site-header" data-header>
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Vasily Guzov — home" data-i18n-aria-label="a11y.brandHome">
-        <span class="brand-mark" aria-hidden="true">vg</span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 94 94"><use href="images/icons.svg#brand-vg"/></svg></span>
         <span class="brand-name">guzov<span>.</span></span>
       </a>
 
@@ -38,10 +38,13 @@
             <span class="nav-meta-status-dot" aria-hidden="true"></span>
             <span data-i18n="header.availableNew">Open to new opportunities</span>
           </p>
-          <a class="nav-meta-email" href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <div class="nav-meta-links">
-            <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
+            </a>
+            <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
+            </a>
           </div>
         </div>
       </nav>
@@ -52,9 +55,9 @@
           <span data-i18n="header.availability">Open to work</span>
         </span>
         <a class="button button--accent button--small header-cta" href="#contact">
-          <span data-i18n="action.discuss">Get in touch</span>
+          <span data-i18n="action.discuss">Discuss your project</span>
           <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
-            <path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/>
+            <use href="images/icons.svg#arrow-up-right"/>
           </svg>
         </a>
         <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="a11y.language">
@@ -62,8 +65,8 @@
           <button class="lang-switch-button" type="button" data-lang="ru" aria-pressed="false" lang="ru" disabled>RU</button>
         </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-menu-toggle>
-          <span></span>
-          <span></span>
+          <svg class="menu-icon--open" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#menu"/></svg>
+          <svg class="menu-icon--close" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#close"/></svg>
         </button>
       </div>
     </div>
@@ -78,42 +81,42 @@
         <div class="hero-content">
           <p class="eyebrow reveal">
             <span class="eyebrow-line" aria-hidden="true"></span>
-            <span data-i18n="hero.role">Fullstack developer</span>
+            <span data-i18n="hero.role">Vasily Guzov · Fullstack &amp; AI integration</span>
             <span class="eyebrow-slash" aria-hidden="true">/</span>
             <span>2026</span>
           </p>
 
           <h1 class="hero-title reveal" id="hero-title" data-i18n-html="hero.title">
             From interface<br>
-            to server —<br>
+            to AI integration —<br>
             <em>seamless.</em>
           </h1>
 
           <p class="hero-lead reveal" data-i18n="hero.lead">
             I’m Vasily Guzov, a fullstack developer with 10 years of commercial
-            experience. I build accessible web applications with TypeScript, React,
-            Next.js, Node.js, and PHP — from architecture to the last interface detail.
+            experience. I build accessible web applications and connect AI to websites,
+            content systems, and internal tools — from architecture to launch.
           </p>
 
           <div class="hero-actions reveal">
             <a class="button button--accent" href="#contact">
-              <span data-i18n="action.discuss">Get in touch</span>
+              <span data-i18n="action.discuss">Discuss your project</span>
               <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
-                <path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/>
+                <use href="images/icons.svg#arrow-up-right"/>
               </svg>
             </a>
-            <a class="button button--ghost" href="#stack">
-              <span data-i18n="hero.viewStack">Explore my stack</span>
+            <a class="button button--ghost" href="#casting-case">
+              <span data-i18n="hero.viewCase">See AI integration cases</span>
               <svg class="button-icon" viewBox="0 0 16 16" aria-hidden="true">
-                <path d="M8 3v10M4 9l4 4 4-4"/>
+                <use href="images/icons.svg#arrow-down"/>
               </svg>
             </a>
           </div>
 
           <ul class="hero-facts reveal" aria-label="Quick facts" data-i18n-aria-label="a11y.facts">
-            <li><span class="hero-fact-num" aria-hidden="true">01</span> <span data-i18n="hero.fact1">Saint Petersburg</span></li>
+            <li><span class="hero-fact-num" aria-hidden="true">01</span> <span data-i18n="hero.fact1">Work remotely</span></li>
             <li><span class="hero-fact-num" aria-hidden="true">02</span> <span data-i18n="hero.fact2">Since 2016</span></li>
-            <li><span class="hero-fact-num" aria-hidden="true">03</span> <span data-i18n="hero.fact3">Accessibility-first</span></li>
+            <li><span class="hero-fact-num" aria-hidden="true">03</span> <span data-i18n="hero.fact3">AI integration</span></li>
             <li><span class="hero-fact-num" aria-hidden="true">04</span> <span data-i18n="hero.fact4">English B2</span></li>
           </ul>
         </div>
@@ -152,7 +155,7 @@
             </div>
 
             <figcaption class="code-card-footer">
-              <span class="code-check"><span aria-hidden="true">✓</span> tsc — no errors</span>
+              <span class="code-check"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="images/icons.svg#check"/></svg> tsc — no errors</span>
               <span>UTF-8</span>
             </figcaption>
           </figure>
@@ -164,21 +167,32 @@
         </div>
       </div>
 
-      <div class="tech-strip" aria-hidden="true">
-        <div class="tech-strip-track">
-          <span>TypeScript</span><b>✳</b>
-          <span>React</span><b>✳</b>
-          <span>Next.js</span><b>✳</b>
-          <span>Node.js</span><b>✳</b>
-          <span>PHP</span><b>✳</b>
-          <span>A11Y</span><b>✳</b>
-          <span>TypeScript</span><b>✳</b>
-          <span>React</span><b>✳</b>
-          <span>Next.js</span><b>✳</b>
-          <span>Node.js</span><b>✳</b>
-          <span>PHP</span><b>✳</b>
-          <span>A11Y</span><b>✳</b>
+      <div class="tech-strip" data-tech-strip>
+        <div class="tech-strip-track" aria-hidden="true">
+          <div class="tech-strip-group" data-tech-strip-group>
+            <svg viewBox="0 0 24 24"><title>Gatsby</title><use href="images/icons.svg#brand-gatsby"/></svg>
+            <svg viewBox="0 0 24 24"><title>Stencil</title><use href="images/icons.svg#brand-stencil"/></svg>
+            <svg viewBox="0 0 24 24"><title>Redux Toolkit</title><use href="images/icons.svg#brand-redux"/></svg>
+            <svg viewBox="0 0 24 24"><title>Storybook</title><use href="images/icons.svg#brand-storybook"/></svg>
+            <svg viewBox="0 0 128 128"><title>Framer Motion</title><use href="images/icons.svg#brand-motion"/></svg>
+            <svg viewBox="0 0 24 24"><title>Drupal</title><use href="images/icons.svg#brand-drupal"/></svg>
+            <svg viewBox="0 0 24 24"><title>Docker</title><use href="images/icons.svg#brand-docker"/></svg>
+            <svg viewBox="0 0 24 24"><title>GitLab CI</title><use href="images/icons.svg#brand-gitlab"/></svg>
+            <svg viewBox="0 0 24 24"><title>Travis CI</title><use href="images/icons.svg#brand-travisci"/></svg>
+            <svg viewBox="0 0 24 24"><title>AWS S3</title><use href="images/icons.svg#brand-amazons3"/></svg>
+            <svg viewBox="0 0 24 24"><title>Cloudflare</title><use href="images/icons.svg#brand-cloudflare"/></svg>
+            <svg viewBox="0 0 24 24"><title>Firebase</title><use href="images/icons.svg#brand-firebase"/></svg>
+            <svg viewBox="0 0 24 24"><title>Jest</title><use href="images/icons.svg#brand-jest"/></svg>
+            <svg viewBox="0 0 24 24"><title>React Testing Library</title><use href="images/icons.svg#brand-testinglibrary"/></svg>
+            <svg viewBox="0 0 24 24"><title>Figma</title><use href="images/icons.svg#brand-figma"/></svg>
+            <svg viewBox="0 0 24 24"><title>Pencil (pen.dev)</title><use href="images/icons.svg#pencil"/></svg>
+          </div>
+          <div class="tech-strip-group" data-tech-strip-copy></div>
         </div>
+        <button class="tech-strip-toggle" type="button" aria-pressed="false" aria-label="Pause technology animation" data-i18n-aria-label="a11y.pauseTechStrip" data-tech-strip-toggle>
+          <svg class="tech-strip-pause" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#pause"/></svg>
+          <svg class="tech-strip-play" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#play"/></svg>
+        </button>
       </div>
     </section>
 
@@ -213,9 +227,9 @@
             <p data-i18n="about.body2">
               Accessibility is part of the process, not a final checklist. I design
               to WCAG, test with NVDA, VoiceOver, and JAWS, and run automated audits
-              with Lighthouse and axe-core. I also mentor developers, set code
-              standards, run usability tests, and use LLM tools to speed up routine
-              work.
+              with Lighthouse and axe-core. I take the same approach to AI integration:
+              start with the work people already do, then decide which steps the system
+              can take on.
             </p>
           </div>
 
@@ -368,7 +382,7 @@
                 <li>strict mode</li>
                 <li>generics</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -387,7 +401,7 @@
                 <li>Redux</li>
                 <li>a11y</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -406,7 +420,7 @@
                 <li>REST</li>
                 <li>PostgreSQL</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -417,7 +431,7 @@
             </div>
             <div class="tech-card-content">
               <h3>PHP &amp; WordPress</h3>
-              <p data-i18n="stack.php.desc">Custom WordPress themes and plugins, headless CMS setups with Drupal, Strapi, and WordPress, plus WPML localization.</p>
+              <p data-i18n="stack.php.desc">Custom WordPress themes and plugins, headless WordPress, and localization with WPML.</p>
             </div>
             <div class="tech-card-foot">
               <ul class="tag-list" aria-label="Core PHP and WordPress skills" data-i18n-aria-label="a11y.skillsPhp">
@@ -425,7 +439,7 @@
                 <li>Headless CMS</li>
                 <li>WPML</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -444,14 +458,34 @@
                 <li>axe-core</li>
                 <li>Screen readers</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="tech-card tech-card--content-platforms reveal">
+            <div class="tech-card-head">
+              <span class="tech-index">06</span>
+              <span class="tech-mark tech-mark--mono" aria-hidden="true">CMS</span>
+            </div>
+            <div class="tech-card-content">
+              <h3>Astro · Strapi · Payload CMS</h3>
+              <p data-i18n="stack.content.desc">I build content-driven sites with Astro and use Strapi and Payload CMS to manage content. In the casting project, an AI assistant writes updates to Payload CMS, which triggers an Astro rebuild.</p>
+            </div>
+            <img class="tech-card-art" src="images/content-workflow.svg" alt="" width="560" height="224" loading="lazy" decoding="async">
+            <div class="tech-card-foot">
+              <ul class="tag-list" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>Astro</li>
+                <li>Strapi</li>
+                <li>Payload CMS</li>
+              </ul>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
         </div>
 
         <p class="stack-note reveal">
           <span class="stack-note-marker" aria-hidden="true">+</span>
-          <span data-i18n="stack.note">Also in my toolkit: Astro, Gatsby, Stencil, Redux Toolkit, Storybook, Framer Motion, Drupal, Strapi, Docker, GitLab CI, Travis, AWS S3, Cloudflare, Firebase, Jest/RTL, and Figma.</span>
+          <span data-i18n="stack.note">Also in my toolkit: Gatsby, Stencil, Redux Toolkit, Storybook, Framer Motion, Drupal, Docker, GitLab CI, Travis, AWS S3, Cloudflare, Firebase, Jest/RTL, Figma, and Pencil (pen.dev).</span>
         </p>
       </div>
     </section>
@@ -467,14 +501,46 @@
             </h2>
           </div>
           <p class="section-intro" data-i18n="projects.intro">
-            Enterprise accessibility, a 2D game, a local-first notes app, and two
-            content platforms — projects I can walk through in detail.
+            AI in two different roles: updating actor profiles from a chat and drafting
+            translations for human review. Below are more examples of my fullstack work.
           </p>
         </div>
 
         <div class="project-list">
-          <article class="project reveal">
+          <article class="project reveal" id="casting-case" aria-labelledby="casting-case-title" tabindex="-1">
             <span class="project-index" aria-hidden="true">01</span>
+            <div class="project-main">
+              <h3 id="casting-case-title" data-i18n="projects.casting.title">Actor profiles: from chat to the website</h3>
+              <p class="project-role" data-i18n="projects.casting.role">AI integration</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.casting.desc">The casting director sends source materials in a chat and can add, update, or remove actor profiles there. I connected the assistant to the site’s content management system so changes go live automatically. The casting director no longer has to copy information into the admin panel.</p>
+              <p data-i18n="projects.casting.applications">The same approach can update product listings from supplier materials, publish listings from messages, or turn incoming requests into CRM records.</p>
+              <details class="project-technical">
+                <summary data-i18n="projects.casting.technicalLabel">How it works</summary>
+                <p data-i18n="projects.casting.technical">The AI assistant creates, updates, and deletes profiles in Payload CMS. After a change, Payload triggers a repository hook that rebuilds the Astro site.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">02</span>
+            <div class="project-main">
+              <h3 data-i18n="projects.four.title">AI-assisted translation for an agency blog</h3>
+              <p class="project-role" data-i18n="projects.four.role">Fullstack developer — full migration</p>
+            </div>
+            <div class="project-details">
+              <p data-i18n="projects.four.desc">I added an English version of the blog. WPML and DeepL/OpenAI assist with translation, and a person reviews the text before publication. Publishing triggers a rebuild of the Astro site using content from WordPress.</p>
+              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
+                <li>Astro</li>
+                <li>WordPress</li>
+                <li>WPML</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-index" aria-hidden="true">03</span>
             <div class="project-main">
               <h3 data-i18n="projects.one.title">Enterprise accessibility platform</h3>
               <p class="project-role" data-i18n="projects.one.role">Lead frontend developer</p>
@@ -490,7 +556,7 @@
           </article>
 
           <article class="project reveal">
-            <span class="project-index" aria-hidden="true">02</span>
+            <span class="project-index" aria-hidden="true">04</span>
             <div class="project-main">
               <h3 data-i18n="projects.two.title">2D Canvas game</h3>
               <p class="project-role" data-i18n="projects.two.role">Frontend, backend, lead</p>
@@ -506,7 +572,7 @@
           </article>
 
           <article class="project reveal">
-            <span class="project-index" aria-hidden="true">03</span>
+            <span class="project-index" aria-hidden="true">05</span>
             <div class="project-main">
               <h3 data-i18n="projects.three.title">Video Notes</h3>
               <p class="project-role" data-i18n="projects.three.role">Developer</p>
@@ -522,23 +588,7 @@
           </article>
 
           <article class="project reveal">
-            <span class="project-index" aria-hidden="true">04</span>
-            <div class="project-main">
-              <h3 data-i18n="projects.four.title">Actor agency blog → JAMstack</h3>
-              <p class="project-role" data-i18n="projects.four.role">Fullstack developer — full migration</p>
-            </div>
-            <div class="project-details">
-              <p data-i18n="projects.four.desc">Moved a WordPress blog to JAMstack: Astro frontend, headless WordPress, an English version, and WPML with AI translation (DeepL/OpenAI) plus human review. Content updates trigger automatic rebuilds and deploys.</p>
-              <ul class="project-tags" aria-label="Technologies" data-i18n-aria-label="a11y.technologies">
-                <li>Astro</li>
-                <li>WordPress</li>
-                <li>WPML</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <span class="project-index" aria-hidden="true">05</span>
+            <span class="project-index" aria-hidden="true">06</span>
             <div class="project-main">
               <h3 data-i18n="projects.five.title">Actor agency website</h3>
               <p class="project-role" data-i18n="projects.five.role">Frontend, backend, CI/CD</p>
@@ -610,29 +660,23 @@
 
           <div class="contact-main">
             <h2 class="contact-title" id="contact-title" data-i18n-html="contact.title">
-              Let’s build<br>
-              <em>something useful.</em>
+              Where are you still<br>
+              <em>copying data by hand?</em>
             </h2>
             <div class="contact-details">
               <p data-i18n="contact.text">
-                I’m open to fullstack roles and selected projects. Tell me about
-                the product, the team, and the stack — I’ll reply with a suggested
-                next step.
+                Tell me what your team does by hand, which tools you use, and what
+                should stay under human control. I’ll suggest a first step we can test
+                without replacing your current tools.
               </p>
-              <a class="contact-email" href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">
-                LinkedIn profile
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M5 19 19 5M8 5h11v11"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-footer">
-            <p data-i18n="contact.messenger">Or message me:</p>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="Message me on LinkedIn" data-i18n-aria-label="contact.linkedin" title="LinkedIn">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
+                </a>
+                <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
+                </a>
+              </div>
             </div>
           </div>
 
@@ -645,14 +689,14 @@
   <footer class="footer">
     <div class="container footer-inner">
       <a class="brand brand--footer" href="#top" aria-label="Vasily Guzov — back to top" data-i18n-aria-label="a11y.brandTop">
-        <span class="brand-mark" aria-hidden="true">vg</span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 94 94"><use href="images/icons.svg#brand-vg"/></svg></span>
         <span class="brand-name">guzov<span>.</span></span>
       </a>
       <p class="footer-copy">© <span data-year>2026</span> <span data-i18n="footer.name">Vasily Guzov</span>. <span data-i18n="footer.tagline">Built with attention to detail.</span></p>
       <a class="back-to-top" href="#top">
         <span data-i18n="footer.top">Top</span>
         <svg viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M8 13V3M4 7l4-4 4 4"/>
+          <use href="images/icons.svg#arrow-up"/>
         </svg>
       </a>
     </div>
