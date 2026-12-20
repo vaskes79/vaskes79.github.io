@@ -38,10 +38,13 @@
             <span class="nav-meta-status-dot" aria-hidden="true"></span>
             <span data-i18n="header.availableNew">Open to new opportunities</span>
           </p>
-          <a class="nav-meta-email" href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <div class="nav-meta-links">
-            <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
+            </a>
+            <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
+            </a>
           </div>
         </div>
       </nav>
@@ -62,8 +65,8 @@
           <button class="lang-switch-button" type="button" data-lang="ru" aria-pressed="false" lang="ru" disabled>RU</button>
         </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-menu-toggle>
-          <span></span>
-          <span></span>
+          <svg class="menu-icon--open" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#menu"/></svg>
+          <svg class="menu-icon--close" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#close"/></svg>
         </button>
       </div>
     </div>
@@ -152,7 +155,7 @@
             </div>
 
             <figcaption class="code-card-footer">
-              <span class="code-check"><span aria-hidden="true">✓</span> tsc — no errors</span>
+              <span class="code-check"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="images/icons.svg#check"/></svg> tsc — no errors</span>
               <span>UTF-8</span>
             </figcaption>
           </figure>
@@ -164,25 +167,32 @@
         </div>
       </div>
 
-      <div class="tech-strip" aria-hidden="true">
-        <div class="tech-strip-track">
+      <div class="tech-strip" data-tech-strip>
+        <div class="tech-strip-track" aria-hidden="true">
           <div class="tech-strip-group" data-tech-strip-group>
-            <span>TypeScript</span><b>✳</b>
-            <span>React</span><b>✳</b>
-            <span>Next.js</span><b>✳</b>
-            <span>Node.js</span><b>✳</b>
-            <span>PHP</span><b>✳</b>
-            <span>A11Y</span><b>✳</b>
+            <svg viewBox="0 0 24 24"><title>Gatsby</title><use href="images/icons.svg#brand-gatsby"/></svg>
+            <svg viewBox="0 0 24 24"><title>Stencil</title><use href="images/icons.svg#brand-stencil"/></svg>
+            <svg viewBox="0 0 24 24"><title>Redux Toolkit</title><use href="images/icons.svg#brand-redux"/></svg>
+            <svg viewBox="0 0 24 24"><title>Storybook</title><use href="images/icons.svg#brand-storybook"/></svg>
+            <svg viewBox="0 0 128 128"><title>Framer Motion</title><use href="images/icons.svg#brand-motion"/></svg>
+            <svg viewBox="0 0 24 24"><title>Drupal</title><use href="images/icons.svg#brand-drupal"/></svg>
+            <svg viewBox="0 0 24 24"><title>Docker</title><use href="images/icons.svg#brand-docker"/></svg>
+            <svg viewBox="0 0 24 24"><title>GitLab CI</title><use href="images/icons.svg#brand-gitlab"/></svg>
+            <svg viewBox="0 0 24 24"><title>Travis CI</title><use href="images/icons.svg#brand-travisci"/></svg>
+            <svg viewBox="0 0 24 24"><title>AWS S3</title><use href="images/icons.svg#brand-amazons3"/></svg>
+            <svg viewBox="0 0 24 24"><title>Cloudflare</title><use href="images/icons.svg#brand-cloudflare"/></svg>
+            <svg viewBox="0 0 24 24"><title>Firebase</title><use href="images/icons.svg#brand-firebase"/></svg>
+            <svg viewBox="0 0 24 24"><title>Jest</title><use href="images/icons.svg#brand-jest"/></svg>
+            <svg viewBox="0 0 24 24"><title>React Testing Library</title><use href="images/icons.svg#brand-testinglibrary"/></svg>
+            <svg viewBox="0 0 24 24"><title>Figma</title><use href="images/icons.svg#brand-figma"/></svg>
+            <svg viewBox="0 0 24 24"><title>Pencil (pen.dev)</title><use href="images/icons.svg#pencil"/></svg>
           </div>
-          <div class="tech-strip-group" data-tech-strip-copy>
-            <span>TypeScript</span><b>✳</b>
-            <span>React</span><b>✳</b>
-            <span>Next.js</span><b>✳</b>
-            <span>Node.js</span><b>✳</b>
-            <span>PHP</span><b>✳</b>
-            <span>A11Y</span><b>✳</b>
-          </div>
+          <div class="tech-strip-group" data-tech-strip-copy></div>
         </div>
+        <button class="tech-strip-toggle" type="button" aria-pressed="false" aria-label="Pause technology animation" data-i18n-aria-label="a11y.pauseTechStrip" data-tech-strip-toggle>
+          <svg class="tech-strip-pause" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#pause"/></svg>
+          <svg class="tech-strip-play" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#play"/></svg>
+        </button>
       </div>
     </section>
 
@@ -372,7 +382,7 @@
                 <li>strict mode</li>
                 <li>generics</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -391,7 +401,7 @@
                 <li>Redux</li>
                 <li>a11y</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -410,7 +420,7 @@
                 <li>REST</li>
                 <li>PostgreSQL</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -429,7 +439,7 @@
                 <li>Headless CMS</li>
                 <li>WPML</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -448,7 +458,7 @@
                 <li>axe-core</li>
                 <li>Screen readers</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
 
@@ -468,7 +478,7 @@
                 <li>Strapi</li>
                 <li>Payload CMS</li>
               </ul>
-              <span class="tech-arrow" aria-hidden="true">↗</span>
+              <span class="tech-arrow" aria-hidden="true"><svg class="button-icon" viewBox="0 0 16 16"><use href="images/icons.svg#arrow-up-right"/></svg></span>
             </div>
           </article>
         </div>
@@ -659,20 +669,14 @@
                 should stay under human control. I’ll suggest a first step we can test
                 without replacing your current tools.
               </p>
-              <a class="contact-email" href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="contact.linkedin">Message me on LinkedIn</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <use href="images/icons.svg#arrow-up-right-wide"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-footer">
-            <p data-i18n="contact.messenger">Find me online:</p>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="Message me on LinkedIn" data-i18n-aria-label="contact.linkedin" title="LinkedIn">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
+                </a>
+                <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
+                </a>
+              </div>
             </div>
           </div>
 

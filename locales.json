@@ -21,6 +21,7 @@
     "a11y.skillsA11y": "Core accessibility skills",
     "a11y.technologies": "Technologies",
     "a11y.copyEmail": "Copy email address",
+    "a11y.pauseTechStrip": "Pause technology animation",
 
     "nav.about": "About",
     "nav.experience": "Experience",
@@ -140,7 +141,6 @@
     "contact.text": "Tell me what your team does by hand, which tools you use, and what should stay under human control. I’ll suggest a first step we can test without replacing your current tools.",
     "contact.linkedin": "Message me on LinkedIn",
     "contact.copy": "Copy",
-    "contact.messenger": "Find me online:",
     "footer.name": "Vasily Guzov",
     "footer.tagline": "Built with attention to detail.",
     "footer.top": "Top",
@@ -174,6 +174,7 @@
     "a11y.skillsA11y": "Ключевые навыки доступности",
     "a11y.technologies": "Технологии",
     "a11y.copyEmail": "Скопировать адрес электронной почты",
+    "a11y.pauseTechStrip": "Приостановить анимацию логотипов",
 
     "nav.about": "Обо мне",
     "nav.experience": "Опыт",
@@ -293,7 +294,6 @@
     "contact.text": "Расскажите, что команда делает вручную, какими инструментами пользуется и что важно оставить под контролем человека. Предложу первый шаг, который можно проверить без замены ваших систем.",
     "contact.linkedin": "Написать в LinkedIn",
     "contact.copy": "Скопировать",
-    "contact.messenger": "Мои профили:",
     "footer.name": "Василий Гузов",
     "footer.tagline": "Сделано с вниманием к деталям.",
     "footer.top": "Наверх",
