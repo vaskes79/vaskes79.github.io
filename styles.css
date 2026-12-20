@@ -430,14 +430,19 @@ svg {
   place-items: center;
   width: 34px;
   height: 34px;
-  border-radius: 9px;
+  clip-path: polygon(
+    12.5% 0, 87.5% 0, 87.5% 6.25%, 93.75% 6.25%, 93.75% 12.5%, 100% 12.5%,
+    100% 87.5%, 93.75% 87.5%, 93.75% 93.75%, 87.5% 93.75%, 87.5% 100%,
+    12.5% 100%, 12.5% 93.75%, 6.25% 93.75%, 6.25% 87.5%, 0 87.5%,
+    0 12.5%, 6.25% 12.5%, 6.25% 6.25%, 12.5% 6.25%
+  );
   background: var(--accent);
   color: var(--accent-ink);
 }
 
 .brand-mark svg {
-  width: 76%;
-  height: 76%;
+  width: 100%;
+  height: 100%;
 }
 
 .brand-name {
@@ -780,6 +785,44 @@ svg {
   object-position: center 28%;
 }
 
+.profile-portrait canvas:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.portrait-toggle:not([hidden]) {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid #bd93f9;
+  border-radius: 50%;
+  color: #fff;
+  background: #282a36;
+  cursor: pointer;
+}
+
+.portrait-toggle::before {
+  content: "";
+  width: 9px;
+  height: 10px;
+  border-inline: 3px solid currentColor;
+}
+
+.portrait-toggle[aria-pressed="true"]::before {
+  width: 0;
+  height: 0;
+  border: solid transparent;
+  border-width: 5px 0 5px 8px;
+  border-left-color: currentColor;
+}
+
 .hero-visual::before {
   content: "";
   position: absolute;
@@ -956,15 +999,33 @@ svg {
 }
 
 .tech-strip {
-  --tech-logo-size: clamp(28px, 3.15vw, 44px);
-  --tech-logo-half-gap: clamp(10px, 1.8vw, 22px);
+  --tech-logo-size: clamp(21px, 2vw, 27px);
+  --tech-logo-half-gap: clamp(12px, 1.6vw, 20px);
   position: relative;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 28px);
+  padding-block: 6px;
   margin-bottom: clamp(14px, 2vw, 28px);
+  border-block: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.tech-strip-label {
+  font: 500 11px var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.tech-strip-window {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
-  border-block: 1px solid var(--accent-glow-border);
-  background: var(--accent);
-  color: var(--accent-ink);
+}
+
+.tech-strip.is-animated .tech-strip-window {
+  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
 }
 
 .tech-strip-group {
@@ -1012,23 +1073,20 @@ svg {
 }
 
 .tech-strip-toggle {
-  position: absolute;
-  top: 50%;
-  right: 12px;
+  flex: none;
   place-items: center;
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 1px solid var(--accent-ink);
+  border: 1px solid var(--line);
   border-radius: 50%;
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: transparent;
+  color: var(--muted);
   cursor: pointer;
-  transform: translateY(-50%);
 }
 
 .tech-strip-toggle:focus-visible {
-  outline-color: var(--accent-ink);
+  outline-color: var(--accent);
 }
 
 .tech-strip-toggle svg {
@@ -1042,8 +1100,8 @@ svg {
 
 @media (hover: hover) {
   .tech-strip-toggle:hover {
-    background: var(--accent-ink);
-    color: var(--accent);
+    background: var(--hover-bg);
+    color: var(--text);
   }
 }
 
@@ -1833,7 +1891,6 @@ svg {
 .brand--footer .brand-mark {
   width: 29px;
   height: 29px;
-  border-radius: 8px;
 }
 
 .brand--footer .brand-name {
@@ -2203,9 +2260,37 @@ svg {
     font-size: 1.03em;
   }
 
+  .hero-visual {
+    margin-inline: auto;
+  }
+
+  .profile-portrait {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    width: min(60vw, 290px);
+    margin: 0 auto -5px;
+    transform-origin: 50% 100%;
+    transform: rotate(-7deg);
+  }
+
+  .code-card-bar .portrait-toggle:not([hidden]) {
+    position: static;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    margin-left: -6px;
+    border: 0;
+    color: var(--muted);
+    background: transparent;
+  }
+
+  .code-card-bar .portrait-toggle:focus-visible {
+    outline-offset: -5px;
+  }
+
   .code-note {
-    top: -20px;
-    right: 3px;
+    display: none;
   }
 
   .section-head {
@@ -2355,7 +2440,6 @@ svg {
   .brand-mark {
     width: 31px;
     height: 31px;
-    border-radius: 8px;
   }
 
   .brand-name {

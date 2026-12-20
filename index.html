@@ -22,7 +22,7 @@
   <header class="site-header" data-header>
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Vasily Guzov — home" data-i18n-aria-label="a11y.brandHome">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 94 94"><use href="images/icons.svg#brand-vg"/></svg></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><use href="images/icons.svg#brand-vg"/></svg></span>
         <span class="brand-name">guzov<span>.</span></span>
       </a>
 
@@ -124,6 +124,8 @@
         <div class="hero-visual reveal">
           <figure class="profile-portrait">
             <img src="images/vguzov-ava.webp" alt="Portrait of Vasily Guzov" data-i18n-alt="a11y.portrait">
+            <canvas width="240" height="296" aria-hidden="true" hidden></canvas>
+            <button class="portrait-toggle" type="button" aria-label="Pause portrait animation" data-i18n-aria-label="a11y.portraitPause" aria-pressed="false" hidden></button>
           </figure>
 
           <figure class="code-card">
@@ -167,8 +169,10 @@
         </div>
       </div>
 
-      <div class="tech-strip" data-tech-strip>
-        <div class="tech-strip-track" aria-hidden="true">
+      <div class="container tech-strip" data-tech-strip>
+        <span class="tech-strip-label" data-i18n="nav.stack">Stack</span>
+        <div class="tech-strip-window" aria-hidden="true">
+          <div class="tech-strip-track">
           <div class="tech-strip-group" data-tech-strip-group>
             <svg viewBox="0 0 24 24"><title>Gatsby</title><use href="images/icons.svg#brand-gatsby"/></svg>
             <svg viewBox="0 0 24 24"><title>Stencil</title><use href="images/icons.svg#brand-stencil"/></svg>
@@ -188,6 +192,7 @@
             <svg viewBox="0 0 24 24"><title>Pencil (pen.dev)</title><use href="images/icons.svg#pencil"/></svg>
           </div>
           <div class="tech-strip-group" data-tech-strip-copy></div>
+          </div>
         </div>
         <button class="tech-strip-toggle" type="button" aria-pressed="false" aria-label="Pause technology animation" data-i18n-aria-label="a11y.pauseTechStrip" data-tech-strip-toggle>
           <svg class="tech-strip-pause" viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#pause"/></svg>
@@ -689,7 +694,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <a class="brand brand--footer" href="#top" aria-label="Vasily Guzov — back to top" data-i18n-aria-label="a11y.brandTop">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 94 94"><use href="images/icons.svg#brand-vg"/></svg></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><use href="images/icons.svg#brand-vg"/></svg></span>
         <span class="brand-name">guzov<span>.</span></span>
       </a>
       <p class="footer-copy">© <span data-year>2026</span> <span data-i18n="footer.name">Vasily Guzov</span>. <span data-i18n="footer.tagline">Built with attention to detail.</span></p>
@@ -703,5 +708,6 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <script src="portrait.js" defer></script>
 </body>
 </html>
