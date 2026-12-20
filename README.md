@@ -1,23 +1,27 @@
-# Привет, я Василий Гузов (Vasily Guzov) 👋
+# Vasily Guzov
 
-**Full-stack разработчик** · TypeScript, React, Node.js, PHP · Web Accessibility
+**Full-stack developer · Web accessibility · AI integration**
 
-Разрабатываю веб-приложения по всему стеку — от frontend-интерфейсов до backend-сервисов. В коммерческой разработке с 2016 года. Особое внимание уделяю доступным интерфейсам и поддерживаемому коду.
+[Live portfolio](https://vaskes79.github.io/) · [LinkedIn](https://www.linkedin.com/in/vasily-guzov-6a7813167/)
 
-## Основные технологии
+I build accessible web applications and use AI to take repetitive work out of existing tools. I’ve worked in commercial development since 2016, leading projects from architecture and API design through CI/CD and production releases. I work primarily with TypeScript, React, Next.js, and Node.js, and test accessibility with screen readers as well as automated checks.
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Gatsby, Redux, MobX
-- **Backend:** Node.js, NestJS, PHP, WordPress, headless CMS
-- **API и данные:** REST, GraphQL, PostgreSQL, MongoDB, MySQL
-- **Accessibility и тестирование:** WCAG, semantic HTML, ARIA, NVDA, VoiceOver, JAWS, Lighthouse, axe-core, Jest, Supertest
-- **Delivery:** Docker, GitLab CI/CD, Travis CI, AWS S3, Cloudflare
+**Open to remote full-stack roles.**
 
-## Избранный проект
+## 01 / Selected work
 
-- **[Video Notes](https://github.com/vaskes79/vdn)** — SPA на React и TypeScript для создания заметок к видео с таймкодами: хранение в IndexedDB, экспорт в Markdown, HTML или plain text.
+### From chat to published actor profiles
 
-## Где меня найти
+A casting director can send materials in a chat instead of re-entering them in an admin panel. I connected an AI assistant to Payload CMS so it can add, update, or remove actor profiles; each change triggers an Astro rebuild.
 
-- [LinkedIn](https://www.linkedin.com/in/vasily-guzov-6a7813167/)
-- [GitHub](https://github.com/vaskes79)
-- [GitVerse](https://gitverse.ru/guzov)
+[![Portfolio illustration: content cards flow into a web page](images/content-workflow.svg)](https://vaskes79.github.io/#casting-case)
+
+[Read the case study →](https://vaskes79.github.io/#casting-case)
+
+- **Enterprise accessibility platform** — Led frontend development on a Next.js site, pairing WCAG-based implementation with screen-reader testing with real users.
+- **AI-assisted translation** — Added an English edition to an agency blog using WordPress and WPML. AI drafts translations; a human reviews them before publication.
+- **[Video Notes](https://github.com/vaskes79/vdn)** — A React app for timestamped video notes, with local IndexedDB storage and Markdown export.
+
+## 02 / About this site
+
+The portfolio pairs bold editorial typography with a code-editor-style hero and system-aware Dracula and Alucard themes. It’s bilingual (English and Russian), supports reduced motion, and ships to GitHub Pages as plain HTML, CSS, and JavaScript with no build step.
