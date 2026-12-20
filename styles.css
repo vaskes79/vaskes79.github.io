@@ -2260,9 +2260,37 @@ svg {
     font-size: 1.03em;
   }
 
+  .hero-visual {
+    margin-inline: auto;
+  }
+
+  .profile-portrait {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    width: min(60vw, 290px);
+    margin: 0 auto -5px;
+    transform-origin: 50% 100%;
+    transform: rotate(-7deg);
+  }
+
+  .code-card-bar .portrait-toggle:not([hidden]) {
+    position: static;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    margin-left: -6px;
+    border: 0;
+    color: var(--muted);
+    background: transparent;
+  }
+
+  .code-card-bar .portrait-toggle:focus-visible {
+    outline-offset: -5px;
+  }
+
   .code-note {
-    top: -20px;
-    right: 3px;
+    display: none;
   }
 
   .section-head {

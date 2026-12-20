@@ -9,6 +9,13 @@
   if (!ctx) return;
 
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const mobile = matchMedia('(max-width: 760px)');
+  const editorBar = card.closest('.hero-visual').querySelector('.code-card-bar');
+  function placeToggle() {
+    (mobile.matches ? editorBar : card).append(toggle);
+  }
+  placeToggle();
+  mobile.addEventListener('change', placeToggle);
   const { width: w, height: h } = screen;
   const pixel = new Image();
   pixel.src = 'images/portrait-pixel.png';
