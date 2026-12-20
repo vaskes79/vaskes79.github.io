@@ -1215,6 +1215,40 @@ svg {
   min-height: 334px;
 }
 
+.tech-card--content-platforms {
+  grid-column: 1 / -1;
+  min-height: 260px;
+}
+
+.tech-card-art {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  margin: 20px auto 0;
+}
+
+@media (min-width: 1061px) {
+  .tech-card--content-platforms {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    column-gap: 24px;
+  }
+
+  .tech-card--content-platforms :is(.tech-card-head, .tech-card-foot) {
+    grid-column: 1 / -1;
+  }
+
+  .tech-card--content-platforms .tech-card-content {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .tech-card-art {
+    margin-top: 0;
+  }
+}
+
 .tech-card::after {
   content: "";
   position: absolute;
@@ -1916,15 +1950,6 @@ svg {
   .tech-card {
     min-height: 300px;
   }
-
-  .tech-card:last-child {
-    grid-column: 1 / -1;
-    min-height: 260px;
-  }
-
-  .tech-card:last-child .tech-card-content {
-    padding-top: 36px;
-  }
 }
 
 @media (max-width: 960px) {
@@ -2220,8 +2245,7 @@ svg {
   }
 
   .tech-card,
-  .tech-card:nth-child(-n + 2),
-  .tech-card:last-child {
+  .tech-card:nth-child(-n + 2) {
     grid-column: auto;
     min-height: 270px;
   }
@@ -2238,10 +2262,6 @@ svg {
 
   .tech-card:nth-child(-n + 2) .tech-card-content h3 {
     font-size: 1.6rem;
-  }
-
-  .tech-card:last-child {
-    min-height: 270px;
   }
 
   .principles {
