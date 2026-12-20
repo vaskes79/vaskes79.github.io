@@ -710,8 +710,8 @@ svg {
 
 .hero-title em {
   display: inline-block;
-  margin-top: 0.045em;
-  padding-right: 0.06em;
+  margin: 0 -0.04em -0.1em 0;
+  padding: 0 0.1em 0.1em;
   color: var(--accent);
   font-size: 1.04em;
   line-height: 0.92;
