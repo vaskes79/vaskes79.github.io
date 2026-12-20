@@ -430,14 +430,19 @@ svg {
   place-items: center;
   width: 34px;
   height: 34px;
-  border-radius: 9px;
+  clip-path: polygon(
+    12.5% 0, 87.5% 0, 87.5% 6.25%, 93.75% 6.25%, 93.75% 12.5%, 100% 12.5%,
+    100% 87.5%, 93.75% 87.5%, 93.75% 93.75%, 87.5% 93.75%, 87.5% 100%,
+    12.5% 100%, 12.5% 93.75%, 6.25% 93.75%, 6.25% 87.5%, 0 87.5%,
+    0 12.5%, 6.25% 12.5%, 6.25% 6.25%, 12.5% 6.25%
+  );
   background: var(--accent);
   color: var(--accent-ink);
 }
 
 .brand-mark svg {
-  width: 76%;
-  height: 76%;
+  width: 100%;
+  height: 100%;
 }
 
 .brand-name {
@@ -1833,7 +1838,6 @@ svg {
 .brand--footer .brand-mark {
   width: 29px;
   height: 29px;
-  border-radius: 8px;
 }
 
 .brand--footer .brand-name {
@@ -2355,7 +2359,6 @@ svg {
   .brand-mark {
     width: 31px;
     height: 31px;
-    border-radius: 8px;
   }
 
   .brand-name {
