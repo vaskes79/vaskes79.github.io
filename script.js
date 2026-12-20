@@ -89,7 +89,7 @@
         repetitions = count;
       }
 
-      strip.style.setProperty('--tech-strip-duration', `${group.getBoundingClientRect().width / 28}s`);
+      strip.style.setProperty('--tech-strip-duration', `${group.getBoundingClientRect().width / 18}s`);
     };
 
     toggle.addEventListener('click', () => {

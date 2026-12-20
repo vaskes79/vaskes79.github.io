@@ -999,15 +999,33 @@ svg {
 }
 
 .tech-strip {
-  --tech-logo-size: clamp(28px, 3.15vw, 44px);
-  --tech-logo-half-gap: clamp(10px, 1.8vw, 22px);
+  --tech-logo-size: clamp(21px, 2vw, 27px);
+  --tech-logo-half-gap: clamp(12px, 1.6vw, 20px);
   position: relative;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 28px);
+  padding-block: 6px;
   margin-bottom: clamp(14px, 2vw, 28px);
+  border-block: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.tech-strip-label {
+  font: 500 11px var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.tech-strip-window {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
-  border-block: 1px solid var(--accent-glow-border);
-  background: var(--accent);
-  color: var(--accent-ink);
+}
+
+.tech-strip.is-animated .tech-strip-window {
+  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
 }
 
 .tech-strip-group {
@@ -1055,23 +1073,20 @@ svg {
 }
 
 .tech-strip-toggle {
-  position: absolute;
-  top: 50%;
-  right: 12px;
+  flex: none;
   place-items: center;
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 1px solid var(--accent-ink);
+  border: 1px solid var(--line);
   border-radius: 50%;
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: transparent;
+  color: var(--muted);
   cursor: pointer;
-  transform: translateY(-50%);
 }
 
 .tech-strip-toggle:focus-visible {
-  outline-color: var(--accent-ink);
+  outline-color: var(--accent);
 }
 
 .tech-strip-toggle svg {
@@ -1085,8 +1100,8 @@ svg {
 
 @media (hover: hover) {
   .tech-strip-toggle:hover {
-    background: var(--accent-ink);
-    color: var(--accent);
+    background: var(--hover-bg);
+    color: var(--text);
   }
 }
 
