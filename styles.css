@@ -763,11 +763,21 @@ svg {
   aspect-ratio: 0.82;
   margin: 0;
   overflow: hidden;
-  border: 4px solid var(--bg);
   border-radius: 18px;
-  background: var(--card-bg);
+  background: var(--bg);
   box-shadow: var(--code-shadow);
   transform: rotate(-4deg);
+}
+
+/* One opaque frame above both media layers, including during crossfades. */
+.profile-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border: 2px solid color-mix(in srgb, var(--faint) 36%, var(--bg));
+  border-radius: inherit;
+  pointer-events: none;
 }
 
 .profile-portrait img {
@@ -780,9 +790,10 @@ svg {
 
 .profile-portrait canvas:not([hidden]) {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  /* Bleed under the single rounded clip, including on a rotated card. */
+  inset: -1px;
+  width: calc(100% + 2px);
+  height: calc(100% + 2px);
 }
 
 .portrait-toggle:not([hidden]) {
@@ -2136,7 +2147,6 @@ svg {
     top: -24px;
     left: -8px;
     width: clamp(96px, 25vw, 126px);
-    border-width: 3px;
   }
 
   .hero-visual::before {
