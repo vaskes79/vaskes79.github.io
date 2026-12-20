@@ -25,3 +25,13 @@ A casting director can send materials in a chat instead of re-entering them in a
 ## 02 / About this site
 
 The portfolio pairs bold editorial typography with a code-editor-style hero and system-aware Dracula and Alucard themes. It’s bilingual (English and Russian), supports reduced motion, and ships to GitHub Pages as plain HTML, CSS, and JavaScript with no build step.
+
+### Contact form configuration
+
+Set `RELAY_BASE_URL` to Relay’s public HTTPS base URL (for example, `https://relay.example.com`), without the `/v1/forms/...` endpoint path. This is browser-visible configuration, not a secret. Set it where the portfolio is served:
+
+- **GitHub Pages:** repository **Settings → Secrets and variables → Actions → Variables → New repository variable**. Name it `RELAY_BASE_URL`, then run **Actions → Deploy static portfolio → Run workflow**. The workflow writes `relay-base-url.txt` into the Pages artifact.
+- **Coolify:** open the **portfolio application → Environment Variables**, add `RELAY_BASE_URL` as a runtime variable, then redeploy. The Caddy deployment serves the value directly at `/relay-base-url.txt`.
+- **Local static server:** create an untracked `relay-base-url.txt` in the site root containing the HTTPS base URL on one line. Open the site via `http://localhost`, not `file://`.
+
+Relay must allow the portfolio’s origin via CORS, including the `OPTIONS` preflight and `POST` with `Content-Type: application/json`. The form treats only HTTP `202` as acceptance.

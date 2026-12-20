@@ -54,6 +54,8 @@
 
   let locales = null;
   let currentLocale = getInitialLocale();
+  let contactFeedbackState = null;
+  const contactFeedback = document.querySelector('.contact-feedback');
 
   const initializeTechStrip = () => {
     const strip = document.querySelector('[data-tech-strip]');
@@ -119,6 +121,113 @@
 
   const translateUi = (key, fallback) => translate(`ui.${key}`, fallback);
 
+  const renderContactFeedback = () => {
+    if (!contactFeedback) return;
+    contactFeedback.textContent = contactFeedbackState ? translate(...contactFeedbackState) : '';
+  };
+
+  const initializeContactForm = () => {
+    const panel = document.querySelector('.contact-panel');
+    if (!panel) return;
+
+    const front = panel.querySelector('.contact-front');
+    const back = panel.querySelector('.contact-back');
+    const open = panel.querySelector('[data-contact-open]');
+    const close = panel.querySelector('[data-contact-close]');
+    const form = panel.querySelector('.contact-form');
+    const title = panel.querySelector('.contact-form-title');
+    const submit = form.querySelector('[type="submit"]');
+    const fieldNames = ['name', 'contact', 'message', 'website'];
+    const visibleFields = fieldNames.slice(0, -1).map((name) => form.elements.namedItem(name));
+    let endpoint;
+    let pendingSubmission;
+
+    const setFeedback = (key, fallback) => {
+      contactFeedbackState = key ? [`contact.${key}`, fallback] : null;
+      renderContactFeedback();
+    };
+
+    const flip = (showForm) => {
+      panel.classList.toggle('is-flipped', showForm);
+      const incoming = showForm ? back : front;
+      const outgoing = showForm ? front : back;
+      incoming.inert = false;
+      (showForm ? title : open).focus({ preventScroll: true });
+      outgoing.inert = true;
+    };
+
+    const getEndpoint = async () => {
+      if (endpoint) return endpoint;
+      const config = await fetch('./relay-base-url.txt', { cache: 'no-cache', signal: AbortSignal.timeout(10000) });
+      if (!config.ok) throw new Error('Relay configuration unavailable');
+
+      const base = new URL((await config.text()).trim());
+      if (base.protocol !== 'https:' || base.username || base.password || base.search || base.hash) {
+        throw new Error('Invalid Relay base URL');
+      }
+
+      endpoint = `${base.href.replace(/\/+$/, '')}/v1/forms/vaskes79-contact/submissions`;
+      return endpoint;
+    };
+
+    open.addEventListener('click', () => flip(true));
+    close.addEventListener('click', () => flip(false));
+    back.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') flip(false);
+    });
+    back.hidden = false;
+    open.disabled = false;
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (submit.disabled || back.inert) return;
+
+      const emptyField = visibleFields.find((field) => !field.value.trim());
+      if (emptyField) {
+        setFeedback('required', 'Please fill in all required fields.');
+        emptyField.focus();
+        return;
+      }
+
+      const values = new FormData(form);
+      const fields = Object.fromEntries(fieldNames.map((name) => [name, values.get(name)]));
+      const signature = JSON.stringify(fields);
+      const restoreSubmitFocus = document.activeElement === submit;
+      submit.disabled = true;
+      visibleFields.forEach((field) => { field.readOnly = true; });
+      setFeedback('sending', 'Sending…');
+
+      try {
+        if (pendingSubmission?.signature !== signature) {
+          pendingSubmission = { signature, id: crypto.randomUUID() };
+        }
+
+        const response = await fetch(await getEndpoint(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ submissionId: pendingSubmission.id, fields }),
+          credentials: 'omit',
+          redirect: 'error',
+          signal: AbortSignal.timeout(15000),
+        });
+
+        if (response.status !== 202) throw new Error(`Relay returned HTTP ${response.status}`);
+
+        pendingSubmission = null;
+        form.reset();
+        setFeedback('accepted', 'Submission accepted');
+      } catch {
+        setFeedback('sendError', 'Could not send your message. Please try again.');
+      } finally {
+        submit.disabled = false;
+        visibleFields.forEach((field) => { field.readOnly = false; });
+        if (restoreSubmitFocus && !back.inert && document.activeElement === document.body) {
+          submit.focus({ preventScroll: true });
+        }
+      }
+    });
+  };
+
   const updateMenuLabel = () => {
     if (!menuToggle) return;
 
@@ -172,6 +281,7 @@
     });
 
     updateMenuLabel();
+    renderContactFeedback();
 
     if (persist) {
       try {
@@ -413,5 +523,6 @@
 
   document.documentElement.classList.add('js');
   initializeTechStrip();
+  initializeContactForm();
   initializeLocalization();
 })();

@@ -18,6 +18,7 @@
 	}
 
 	respond /health 200
+	respond /relay-base-url.txt "{env.RELAY_BASE_URL}" 200
 
 	# Security headers
 	header {

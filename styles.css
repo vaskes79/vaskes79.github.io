@@ -1708,6 +1708,22 @@ svg {
 }
 
 .contact-panel {
+  perspective: 2000px;
+}
+
+.contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  transform-style: preserve-3d;
+  transition: transform 0.85s cubic-bezier(0.65, 0, 0.22, 1);
+}
+
+.contact-panel.is-flipped .contact-card {
+  transform: rotateY(180deg);
+}
+
+.contact-face {
+  grid-area: 1 / 1;
   position: relative;
   overflow: hidden;
   overflow: clip;
@@ -1715,6 +1731,16 @@ svg {
   border-radius: var(--radius-lg);
   background: var(--accent);
   color: var(--accent-ink);
+  backface-visibility: hidden;
+}
+
+.contact-back {
+  transform: rotateY(180deg);
+}
+
+.contact-back:not([hidden]) {
+  display: flex;
+  flex-direction: column;
 }
 
 .contact-top {
@@ -1746,17 +1772,34 @@ svg {
   padding: 7px 11px;
   border: 1px solid rgb(var(--accent-ink-rgb) / 0.22);
   border-radius: 999px;
+  background: transparent;
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.contact-status:enabled {
+  cursor: pointer;
+}
+
+.contact-status:enabled:hover {
+  border-color: var(--accent-ink);
+  background: var(--accent-ink);
+  color: var(--accent);
+}
+
+.contact-face :focus-visible {
+  outline-color: var(--accent-ink);
 }
 
 .contact-status-dot {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--accent-ink);
+  flex-shrink: 0;
+  background: currentColor;
 }
 
 .contact-main {
@@ -1787,6 +1830,88 @@ svg {
   color: rgb(var(--accent-ink-rgb) / 0.84);
   font-size: 14px;
   line-height: 1.75;
+}
+
+.contact-form {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  gap: 16px 20px;
+  width: min(100%, 640px);
+  margin: auto;
+  padding-top: clamp(24px, 4vw, 44px);
+}
+
+.contact-form-title,
+.contact-field--message,
+.contact-form-actions {
+  grid-column: 1 / -1;
+}
+
+.contact-form-title {
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+}
+
+.contact-field {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-field small {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.contact-field :is(input, textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid rgb(var(--accent-ink-rgb) / 0.55);
+  border-radius: 10px;
+  background: rgb(var(--accent-ink-rgb) / 0.04);
+  color: var(--accent-ink);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.contact-field textarea {
+  resize: vertical;
+}
+
+.contact-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.contact-submit {
+  padding: 9px 16px;
+  border-color: var(--accent-ink);
+  background: var(--accent-ink);
+  color: var(--accent);
+}
+
+.contact-submit:enabled:hover {
+  background: transparent;
+  color: var(--accent-ink);
+}
+
+.contact-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.contact-feedback {
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .copy-button {
@@ -2394,7 +2519,7 @@ svg {
     margin-top: 25px;
   }
 
-  .contact-panel {
+  .contact-face {
     border-radius: 22px;
   }
 
@@ -2531,7 +2656,7 @@ svg {
     padding: 20px;
   }
 
-  .contact-panel {
+  .contact-face {
     padding: 22px 20px;
   }
 

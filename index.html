@@ -655,37 +655,76 @@
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact-panel reveal">
-          <div class="contact-top">
-            <p class="contact-kicker" data-i18n="contact.kicker">(06) · Contact</p>
-            <span class="contact-status">
-              <span class="contact-status-dot" aria-hidden="true"></span>
-              <span data-i18n="contact.status">Open to new opportunities</span>
-            </span>
-          </div>
-
-          <div class="contact-main">
-            <h2 class="contact-title" id="contact-title" data-i18n-html="contact.title">
-              Where are you still<br>
-              <em>copying data by hand?</em>
-            </h2>
-            <div class="contact-details">
-              <p data-i18n="contact.text">
-                Tell me what your team does by hand, which tools you use, and what
-                should stay under human control. I’ll suggest a first step we can test
-                without replacing your current tools.
-              </p>
-              <div class="social-links">
-                <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="Message me on LinkedIn" data-i18n-aria-label="contact.linkedin" title="LinkedIn">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
-                </a>
-                <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
-                </a>
+          <div class="contact-card">
+            <div class="contact-face contact-front">
+              <div class="contact-top">
+                <p class="contact-kicker" data-i18n="contact.kicker">(06) · Contact</p>
+                <button class="contact-status" type="button" aria-controls="contact-form-face" data-contact-open disabled>
+                  <span class="contact-status-dot" aria-hidden="true"></span>
+                  <span data-i18n="contact.status">Open to new opportunities</span>
+                  <span class="sr-only" data-i18n="contact.openForm">— Open contact form</span>
+                </button>
               </div>
+
+              <div class="contact-main">
+                <h2 class="contact-title" id="contact-title" data-i18n-html="contact.title">
+                  Where are you still<br>
+                  <em>copying data by hand?</em>
+                </h2>
+                <div class="contact-details">
+                  <p data-i18n="contact.text">
+                    Tell me what your team does by hand, which tools you use, and what
+                    should stay under human control. I’ll suggest a first step we can test
+                    without replacing your current tools.
+                  </p>
+                  <div class="social-links">
+                    <a href="https://www.linkedin.com/in/vasily-guzov-6a7813167/" target="_blank" rel="noopener noreferrer" aria-label="Message me on LinkedIn" data-i18n-aria-label="contact.linkedin" title="LinkedIn">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-linkedin"/></svg>
+                    </a>
+                    <a href="https://github.com/vaskes79" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="images/icons.svg#brand-github"/></svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <span class="contact-star" aria-hidden="true">✳</span>
+            </div>
+
+            <div class="contact-face contact-back" id="contact-form-face" hidden inert>
+              <div class="contact-top">
+                <p class="contact-kicker" data-i18n="contact.kicker">(06) · Contact</p>
+                <button class="contact-status" type="button" data-contact-close data-i18n="contact.back">← Back</button>
+              </div>
+
+              <form class="contact-form" method="post" aria-labelledby="contact-form-title">
+                <h2 class="contact-form-title" id="contact-form-title" tabindex="-1" data-i18n="contact.formTitle">Get in touch</h2>
+                <label class="contact-field" for="contact-name">
+                  <span data-i18n="contact.formName">Name</span>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100">
+                </label>
+                <label class="contact-field" for="contact-reply">
+                  <span data-i18n="contact.formReply">How to reach you</span>
+                  <input id="contact-reply" name="contact" type="text" aria-describedby="contact-reply-hint" required maxlength="150">
+                  <small id="contact-reply-hint" data-i18n="contact.formReplyHint">Telegram, email, or phone</small>
+                </label>
+                <label class="contact-field contact-field--message" for="contact-message">
+                  <span data-i18n="contact.formMessage">Message</span>
+                  <textarea id="contact-message" name="message" rows="3" required maxlength="2000"></textarea>
+                </label>
+                <div class="sr-only" aria-hidden="true">
+                  <label for="contact-website">Website</label>
+                  <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="contact-form-actions">
+                  <button class="contact-status contact-submit" type="submit" data-i18n="contact.send">Send</button>
+                  <p class="contact-feedback" role="status" aria-atomic="true"></p>
+                </div>
+              </form>
+
+              <span class="contact-star" aria-hidden="true">✳</span>
             </div>
           </div>
-
-          <span class="contact-star" aria-hidden="true">✳</span>
         </div>
       </div>
     </section>
