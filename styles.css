@@ -974,6 +974,7 @@ svg {
 .tech-strip {
   position: relative;
   z-index: 2;
+  margin-bottom: clamp(14px, 2vw, 28px);
   overflow: hidden;
   border-block: 1px solid var(--accent-glow-border);
   background: var(--accent);
@@ -982,7 +983,16 @@ svg {
 
 .tech-strip-track {
   display: flex;
+  min-width: max-content;
   width: max-content;
+  will-change: transform;
+  animation: tech-strip-scroll 36s linear infinite;
+}
+
+.tech-strip-group {
+  display: flex;
+  flex-shrink: 0;
+  min-width: 100vw;
 }
 
 .tech-strip-track span {
@@ -1002,6 +1012,12 @@ svg {
   font-size: 13px;
   font-weight: 400;
   opacity: 0.64;
+}
+
+@keyframes tech-strip-scroll {
+  to {
+    transform: translateX(calc(-50%));
+  }
 }
 
 /* About */

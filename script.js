@@ -12,6 +12,8 @@
   const languageButtons = [...document.querySelectorAll('[data-lang]')];
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const desktopMedia = window.matchMedia('(min-width: 961px)');
+  const techStripGroup = document.querySelector('[data-tech-strip-group]');
+  const techStripCopy = document.querySelector('[data-tech-strip-copy]');
 
   const textBindings = [...document.querySelectorAll('[data-i18n]')].map((element) => ({
     element,
@@ -53,6 +55,23 @@
 
   let locales = null;
   let currentLocale = getInitialLocale();
+
+  const fillTechStrip = () => {
+    if (!techStripGroup || !techStripCopy) return;
+
+    const sourceItems = [...techStripGroup.children].map((item) => item.cloneNode(true));
+    if (!sourceItems.length) return;
+
+    techStripGroup.replaceChildren(...sourceItems.map((item) => item.cloneNode(true)));
+
+    let sourceIndex = 0;
+    while (techStripGroup.scrollWidth <= window.innerWidth + sourceItems[0].getBoundingClientRect().width) {
+      techStripGroup.append(sourceItems[sourceIndex % sourceItems.length].cloneNode(true));
+      sourceIndex += 1;
+    }
+
+    techStripCopy.replaceChildren(...[...techStripGroup.children].map((item) => item.cloneNode(true)));
+  };
 
   function getInitialLocale() {
     try {
@@ -360,5 +379,6 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   document.documentElement.classList.add('js');
+  fillTechStrip();
   initializeLocalization();
 })();
